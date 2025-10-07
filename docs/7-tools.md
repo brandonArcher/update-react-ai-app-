@@ -1,0 +1,13 @@
+- [Npm Check](https://www.npmjs.com/package/npm-check) - Check for outdated and unused dependencies
+- [EditorConfig](https://editorconfig.org) - IDE configuration
+- [Vite](https://vite.dev) - Build tool, bundler and dev server
+- [TypeScript](https://www.typescriptlang.org) - Type checker
+- [ESLint](https://eslint.org) - Linter for JavaScript
+- [TypeScript ESLint](https://typescript-eslint.io) - Linter for TypeScript
+- [ESLint Plugin Simple Import Sort](https://github.com/lydell/eslint-plugin-simple-import-sort) - Sort imports automatically
+- [ESLint Plugin React Hooks](https://www.npmjs.com/package/eslint-plugin-react-hooks) - Rules for react hooks
+- [ESLint Plugin React Refresh](https://www.npmjs.com/package/eslint-plugin-react-refresh) - Rules for react refresh
+- [Husky](https://typicode.github.io/husky) - Run scripts before commit and push
+- [LintStaged](https://github.com/lint-staged/lint-staged) - Run linters on staged files
+- [Commitlint](https://commitlint.js.org) - Validate commits with Conventional Commits specification
+- [Vitest](https://vitest.dev) - Testing framework
