@@ -6,8 +6,8 @@
 - ✅ [ESLint Plugin Simple Import Sort](https://github.com/lydell/eslint-plugin-simple-import-sort) - Sort imports automatically
 - ✅ [ESLint Plugin React Hooks](https://www.npmjs.com/package/eslint-plugin-react-hooks) - Rules for react hooks
 - ✅ [ESLint Plugin React Refresh](https://www.npmjs.com/package/eslint-plugin-react-refresh) - Rules for react refresh
-- [Husky](https://typicode.github.io/husky) - Run scripts before commit and push
-- [LintStaged](https://github.com/lint-staged/lint-staged) - Run linters on staged files
+- ✅ [Husky](https://typicode.github.io/husky) - Run scripts before commit and push
+- ✅ [LintStaged](https://github.com/lint-staged/lint-staged) - Run linters on staged files
 - [Commitlint](https://commitlint.js.org) - Validate commits with Conventional Commits specification
 - [TypeScript](https://www.typescriptlang.org) - Type checker
 - [Vitest](https://vitest.dev) - Testing framework
