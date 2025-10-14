@@ -20,7 +20,8 @@ export default defineConfig([
       'jsx-quotes': ['error', 'prefer-single'],
       'comma-dangle': ['error', 'never'],
       'eqeqeq': ['error', 'always'],
-      'simple-import-sort/imports': 'error'
+      'simple-import-sort/imports': 'error',
+      '@typescript-eslint/consistent-type-definitions': 'off'
     }
   }
 ])
