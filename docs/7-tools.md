@@ -9,5 +9,5 @@
 - ✅ [Husky](https://typicode.github.io/husky) - Run scripts before commit and push
 - ✅ [LintStaged](https://github.com/lint-staged/lint-staged) - Run linters on staged files
 - ✅ [Commitlint](https://commitlint.js.org) - Validate commits with Conventional Commits specification
-- [TypeScript](https://www.typescriptlang.org) - Type checker
+- ✅ [TypeScript](https://www.typescriptlang.org) - Type checker
 - [Vitest](https://vitest.dev) - Testing framework
